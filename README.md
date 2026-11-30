@@ -59,16 +59,23 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 
 ## Developed By
 
-**Name:** ____________________________
+**Name:** S VASUNTHARA SAI
 
-**Register No:** ______________________
+**Register No:** 212224230297
 
 ## Output
+
+### ORIGINAL IMAGE
+<img width="265" height="205" alt="image" src="https://github.com/user-attachments/assets/4ad473eb-03ee-4847-b21b-7bf5790b1b9c" />
+
 
 ### Original Grayscale Image
 
 - The grayscale version of the input image is displayed.
 - Serves as the input for thresholding operations.
+  
+<img width="261" height="200" alt="image" src="https://github.com/user-attachments/assets/c30778b7-74c4-4d2a-962d-15b77b3b18c8" />
+
 
 ### Global Thresholding
 
@@ -76,6 +83,9 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 - Thresholded image is displayed.
 - A fixed threshold value is used for segmentation.
 - Pixels are classified as foreground or background.
+
+<img width="257" height="206" alt="image" src="https://github.com/user-attachments/assets/b21b9aa1-ea2b-4dd0-b969-6e29606f9717" />
+
 
 ### Adaptive Thresholding
 
@@ -85,12 +95,17 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 - Threshold values vary across different regions of the image.
 - Suitable for images with uneven illumination.
 
+<img width="262" height="206" alt="image" src="https://github.com/user-attachments/assets/fc25cfa3-6599-4a49-918a-cd18e34c78fe" />
+
+
 ### Otsu's Thresholding
 
 - Original image is displayed.
 - Otsu segmented image is displayed.
 - Optimal threshold value is calculated automatically.
 - Produces improved segmentation for bimodal histograms.
+
+<img width="258" height="212" alt="image" src="https://github.com/user-attachments/assets/e57f6399-d85f-4995-88bc-d4cabe40abfa" />
 
 
 ## Result
